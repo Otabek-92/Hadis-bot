@@ -1,0 +1,4 @@
+requests
+beautifulsoup4
+translate
+python-telegram-bot
